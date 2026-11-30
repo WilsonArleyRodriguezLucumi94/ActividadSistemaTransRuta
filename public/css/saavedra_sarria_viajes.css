@@ -18,9 +18,7 @@ body {
 .simbolo svg { width: 1.6rem; height: 1.6rem; }
 .descriptor { margin-left: auto; color: #e2ede6; font-size: .9rem; font-weight: 450; }
 main.contenedor { padding: clamp(2.5rem, 7vw, 5.7rem) 0 3rem; }
-.etiqueta { margin: 0 0 .6rem; color: #416650; font-size: .8rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
-h1 { margin: 0; font-size: clamp(2.1rem, 5.5vw, 3.8rem); line-height: 1.08; letter-spacing: -.045em; }
-.entrada { color: var(--secundario); margin: .8rem 0 2.2rem; }
+h1 { margin: 0 0 2rem; font-size: clamp(2.1rem, 5.5vw, 3.8rem); line-height: 1.08; letter-spacing: -.045em; }
 .panel { border: 1px solid var(--borde); border-radius: 1rem; background: #fff; overflow: hidden; }
 .encabezado, .paginacion { display: flex; gap: .75rem; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 1rem 1.3rem; }
 h2 { margin: 0; font-size: 1.12rem; }

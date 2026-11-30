@@ -21,9 +21,7 @@
     </header>
 
     <main class="contenedor">
-        <p class="etiqueta">Consulta de horarios</p>
         <h1>Viajes programados</h1>
-        <p class="entrada">Consulta el recorrido, la salida y el precio de cada viaje.</p>
 
         <section class="panel" aria-labelledby="titulo-salidas">
             <div class="encabezado">
@@ -34,7 +32,7 @@
             @if ($viajes->total() === 0)
                 <p class="vacio">Todavía no hay viajes programados.</p>
             @elseif ($viajes->isEmpty())
-                <p class="vacio">Esta página no tiene salidas. <a href="{{ $viajes->url(1) }}">Ir a la primera página</a></p>
+                <p class="vacio">Esta página no tiene salidas. <a href="{{ $viajes->url(1) }}">Primera página</a></p>
             @else
                 <div class="tabla-scroll" role="region" aria-label="Tabla de viajes programados" tabindex="0">
                     <table>
